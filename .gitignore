@@ -1,0 +1,20 @@
+# 环境与密钥
+.env
+*.env
+*.key
+secrets/
+
+# 评测中间产物
+eval/answers/
+eval/*.log
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# 依赖
+node_modules/
+__pycache__/
+*.pyc
